@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ServerForDebugSnake": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
